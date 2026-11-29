@@ -1,0 +1,28 @@
+name: Wrong verdict
+description: refmark marked a reference or citation wrongly
+labels: [accuracy]
+body:
+  - type: textarea
+    id: reference
+    attributes:
+      label: The reference (and the in-text citation, if that is the problem)
+      description: Paste it exactly as written. Do not paste private text from the rest of the document.
+    validations:
+      required: true
+  - type: textarea
+    id: said
+    attributes:
+      label: What refmark said
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What is right, and how you know (a DOI or link helps)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Output of `refmark --version`

@@ -1,0 +1,40 @@
+[project]
+name = "refmark"
+version = "0.4.0"
+description = "Check the references of a paper (Word, PDF, LaTeX, BibTeX) for invented, mismatched and retracted citations, and write the findings back as Word comments."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = ["python-docx>=1.2"]
+authors = [{ name = "Mahammadali Akbarli" }]
+keywords = ["citations", "references", "bibliography", "docx", "word", "hallucination", "crossref", "retraction", "academic"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Processing",
+]
+
+[project.urls]
+Homepage = "https://github.com/Zeusmma/refmark"
+Issues = "https://github.com/Zeusmma/refmark/issues"
+
+[project.scripts]
+refmark = "refmark.cli:main"
+
+[project.optional-dependencies]
+pdf = ["pypdf>=6.21.4"]
+dev = ["pytest", "pypdf>=6.21.4"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

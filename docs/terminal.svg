@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="617" viewBox="0 0 960 617">
+<rect width="960" height="617" rx="10" fill="#0d1117"/>
+<circle cx="22" cy="18" r="6" fill="#ff5f56"/><circle cx="42" cy="18" r="6" fill="#ffbd2e"/><circle cx="62" cy="18" r="6" fill="#27c93f"/>
+<g font-family="SFMono-Regular,Menlo,Consolas,monospace" font-size="12.5">
+<text x="18" y="48" fill="#f0f6fc" font-weight="bold" xml:space="preserve">$ refmark paper.docx --fix</text>
+<text x="18" y="67" fill="#f0f6fc" font-weight="bold" xml:space="preserve">refmark: 12 references - 6 verified, 1 retracted, 2 mismatch, 2 not found, 1 web; in-text...</text>
+<text x="18" y="86" fill="#c9d1d9" xml:space="preserve">  sources: median year 2016, newest 2023, oldest 1998; 5 of 12 are more than 10 years old</text>
+<text x="18" y="105" fill="#f85149" xml:space="preserve">[5] RETRACTED: Wakefield, A. J., Murch, S. H., Anthony, A., Linnell, J., Casson, D. M., M...</text>
+<text x="18" y="124" fill="#8b949e" xml:space="preserve">    the paper has been retracted</text>
+<text x="18" y="143" fill="#8b949e" xml:space="preserve">    retraction notice: https://doi.org/10.1016/s0140-6736(10)60175-4</text>
+<text x="18" y="162" fill="#d29922" xml:space="preserve">[6] MISMATCH: Kingma, D. P., &amp; Ba, J. (2015). Adam: A method for stochastic optimization....</text>
+<text x="18" y="181" fill="#8b949e" xml:space="preserve">    the DOI 10.1038/nature14539 belongs to a different paper: &quot;Deep learning&quot;</text>
+<text x="18" y="200" fill="#d29922" xml:space="preserve">[7] MISMATCH: Devlin, J., Chang, M.-W., Lee, K., &amp; Toutanova, K. (2012). BERT: Pre-traini...</text>
+<text x="18" y="219" fill="#8b949e" xml:space="preserve">    year 2012 cited, index says 2019</text>
+<text x="18" y="238" fill="#8b949e" xml:space="preserve">    suggested fix added as a tracked change: 2012 → 2019</text>
+<text x="18" y="257" fill="#db61a2" xml:space="preserve">[8] NOT_FOUND: Thompson, R. J., &amp; Okafor, L. M. (2021). Neural scaffolding of adaptive pr...</text>
+<text x="18" y="276" fill="#8b949e" xml:space="preserve">    DOI 10.1016/j.jti.2021.03.017 does not resolve in Crossref, DataCite or OpenAlex</text>
+<text x="18" y="295" fill="#8b949e" xml:space="preserve">    not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (book...</text>
+<text x="18" y="314" fill="#db61a2" xml:space="preserve">[9] NOT_FOUND: Martinez, A., Chen, W., &amp; Patel, S. (2022). Recursive gradient pruning for...</text>
+<text x="18" y="333" fill="#8b949e" xml:space="preserve">    not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (book...</text>
+<text x="18" y="352" fill="#58a6ff" xml:space="preserve">[11] WEB: World Bank. (2020). Digital health for rural growth. https://www.worldbank.org/...</text>
+<text x="18" y="371" fill="#8b949e" xml:space="preserve">    web source: link not opened (run with --check-urls to test it)</text>
+<text x="18" y="390" fill="#8b949e" xml:space="preserve">    not cited in the text (refmark found no in-text citation for it)</text>
+<text x="18" y="409" fill="#3fb950" xml:space="preserve">[12] VERIFIED: Y. LeCun, Y. Bengio, and G. Hinton, &quot;Deep learning,&quot; Nature, vol. 521, no....</text>
+<text x="18" y="428" fill="#8b949e" xml:space="preserve">    found in Crossref: https://doi.org/10.1038/nature14539</text>
+<text x="18" y="447" fill="#8b949e" xml:space="preserve">    the entry has no DOI; add the one above if your citation style asks for DOIs</text>
+<text x="18" y="466" fill="#8b949e" xml:space="preserve">    suggested fix added as a tracked change: add → https://doi.org/10.1038/nature14539</text>
+<text x="18" y="485" fill="#8b949e" xml:space="preserve">    repeats reference [1]</text>
+<text x="18" y="504" fill="#d29922" xml:space="preserve">in text: Rossi and Bianchi (2019): no matching entry in the reference list</text>
+<text x="18" y="523" fill="#a5d6ff" xml:space="preserve">tracked change: [3] add https://doi.org/10.1109/cvpr.2016.90 (DOI from the index record)</text>
+<text x="18" y="542" fill="#a5d6ff" xml:space="preserve">tracked change: [7] 2012 → 2019 (year from the index record)</text>
+<text x="18" y="561" fill="#a5d6ff" xml:space="preserve">tracked change: [12] add https://doi.org/10.1038/nature14539 (DOI from the index record)</text>
+<text x="18" y="580" fill="#c9d1d9" xml:space="preserve">annotated copy: paper.refmark.docx</text>
+</g></svg>

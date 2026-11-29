@@ -1,0 +1,3 @@
+- [ ] Every behaviour change has a test in `tests/test_refmark.py`
+- [ ] `pytest` passes
+- [ ] For matching changes: `python bench/run_bench.py bench/holdout.jsonl` still shows 0 bad references passed as verified

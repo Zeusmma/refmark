@@ -1,0 +1,16 @@
+name: Crash or other bug
+description: refmark crashed, or the Word file looks wrong
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: The command you ran and the full error output.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: refmark, Python and OS version

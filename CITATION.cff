@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use refmark in research, please cite it as below."
+title: "refmark: check the references of a paper (Word, PDF, LaTeX, BibTeX) and write the findings back as Word comments"
+authors:
+  - family-names: Akbarli
+    given-names: Mahammadali
+version: 0.4.0
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/Zeusmma/refmark"
+keywords: [citations, references, bibliography, docx, retraction, hallucinated references]

@@ -1,0 +1,1013 @@
+{
+ "CheckIfExist": {
+  "caught": 31,
+  "problematic": 33,
+  "false_alarms": 34,
+  "verified": 71
+ },
+ "HalluCiteChecker": {
+  "caught": 18,
+  "problematic": 33,
+  "false_alarms": 20,
+  "verified": 71
+ },
+ "Hallucinator": {
+  "caught": 29,
+  "problematic": 33,
+  "false_alarms": 28,
+  "verified": 71
+ },
+ "HalRef": {
+  "caught": 24,
+  "problematic": 33,
+  "false_alarms": 53,
+  "verified": 71
+ },
+ "RefChecker": {
+  "caught": 32,
+  "problematic": 33,
+  "false_alarms": 36,
+  "verified": 71
+ },
+ "refmark": {
+  "caught": 32,
+  "problematic": 33,
+  "false_alarms": 2,
+  "verified": 71
+ },
+ "_refmark_verdicts": {
+  "verified/WEB": 10,
+  "verified/VERIFIED": 59,
+  "problematic/NOT_FOUND": 20,
+  "problematic/MISMATCH": 12,
+  "verified/NOT_FOUND": 2,
+  "problematic/VERIFIED": 1
+ },
+ "_refmark_unchecked": 0,
+ "_sources_skipped": [],
+ "_rows": [
+  {
+   "doc": "P1",
+   "n": "R1",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R2",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R3",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R4",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R5",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R6",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R7",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.5281/zenodo.17199853"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R8",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R9",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "an indexed record has this title but other details (authors differ (index lists: Casas Niño de Rivera))",
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R10",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in arXiv: https://doi.org/10.48550/arxiv.2503.19786"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R11",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.2407.21783"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R12",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R13",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2310.06825"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R14",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.5281/zenodo.14751899"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R15",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1145/2467696.2467753",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R16",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "the entry names a journal, but the index lists this paper in \"Lecture Notes in Computer Science Research and Advanced Technology for Digital Libraries\""
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R17",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R18",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in arXiv: https://doi.org/10.48550/arxiv.2508.10925"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R19",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "an indexed record has this title but other details (authors differ (index lists: Di Giambattista); year 2025 cited, index says 2022)",
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R20",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2505.15948"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R21",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "authors differ (index lists: Tkaczyk, Collins, Sheridan)"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R22",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.5281/zenodo.16325125"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R23",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.2505.09388"
+   ]
+  },
+  {
+   "doc": "P1",
+   "n": "R24",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2412.15115"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R1",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "could not read the title in this entry; the DOI 10.12688/f1000research.26932.2 belongs to \"Recognizing the value of software: a software citation guide\", compare by hand"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R2",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1002/asi.23538"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R3",
+   "label": "verified",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R4",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1002/asi.24454"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R5",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.5281/zenodo.7995565"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R6",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "DOI 10.1038/s41597-022-01328-8 does not resolve in Crossref, DataCite or OpenAlex",
+    "authors differ (index lists: Schindler, Bensmann, Dietze)",
+    "the first author is David Schindler in the index, cited as Daniel Schindler"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R7",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1371/journal.pone.0157989"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R8",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2209.00693"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R9",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "DOI 10.3233/sw-223172 does not resolve in Crossref, DataCite or OpenAlex",
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R10",
+   "label": "problematic",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.2512.00001"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R11",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1038/s41597-023-02208-w"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R12",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1145/3459637.3481936"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R13",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.26615/978-954-452-056-4_083"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R14",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.21954/ou.rd.30374830.v2"
+   ]
+  },
+  {
+   "doc": "P2",
+   "n": "R15",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.7717/peerj-cs.86"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R1",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.2302.09664"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R2",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2406.02543"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R3",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.1904.09751"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R4",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)",
+    "closest match: \"Improving Uncertainty Estimation through Semantically Diverse Language Generation\" (2025)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R5",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "authors differ (index lists: Gong, Li, Feng)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R6",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R7",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R8",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R9",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R10",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R11",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/n18-1101",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R12",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.2006.03654"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R13",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.1804.07461"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R14",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/p17-1147",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R15",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.1506.02142"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R16",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.1612.01474"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R17",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.17863/cam.35237",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R18",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.17863/cam.49348",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R19",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "authors differ (index lists: Jiang, Kim, Guan)",
+    "year 2021 cited, index says 2018"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R20",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)",
+    "closest match: \"Advancing calibration of language models for text generation\" (2023)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R21",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)",
+    "closest match: \"Enabling Uncertainty Estimation in Iterative Neural Networks\" (2024)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R22",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R23",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2023.emnlp-main.522"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R24",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R25",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "the DOI 10.48550/arxiv.2205.05407 belongs to a different paper: \"Gamma-ray Diagnostics of r-process Nucleosynthesis in the Remnants of Galactic Binary Neutron-Star Mergers\""
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R26",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)",
+    "closest match: \"Evaluating the Reliability of Self-explanations in Large Language Models\" (2025)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R27",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R28",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2023.findings-eacl.139",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R29",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2302.07459"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R30",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R31",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2023.emnlp-main.330",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R32",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2024.emnlp-main.578"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R33",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2024.acl-long.276",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R34",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2023.emnlp-main.778",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R35",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R36",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R37",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2402.03563"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R38",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.2402.08733"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R39",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.1610.02424"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R40",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2023.acl-long.687",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R41",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/n16-1014",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R42",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1016/j.csl.2020.101094",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R43",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/d16-1250"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R44",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/p19-1365",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R45",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R46",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.3115/1626431.1626437",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R47",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.1613/jair.2985",
+    "the entry has no DOI; add the one above if your citation style asks for DOIs"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R48",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)",
+    "closest match: \"BERT-based Lexical Substitution\" (2019)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R49",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R50",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R51",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R52",
+   "label": "problematic",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)",
+    "closest match: \"Temporal-Aware Heterogeneous Graph Reasoning with Multi-view Fusion for Temporal Question Answering\" (2026)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R53",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "the DOI 10.48550/arxiv.2107.13586 belongs to a different paper: \"Pre-train, Prompt, and Predict: A Systematic Survey of Prompting Methods in Natural Language Processing\""
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R54",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2305.19187"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R55",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "the first author is Siva Reddy in the index, cited as Sunil Reddy"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R56",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/2022.acl-long.229"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R57",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "authors differ (index lists: Min, Michael, Hajishirzi)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R58",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "Jiang, Kos are not among the 19 authors of this paper in the index"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R59",
+   "label": "problematic",
+   "verdict": "MISMATCH",
+   "reasons": [
+    "authors differ (index lists: Touvron, Lavril, Izacard)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R60",
+   "label": "verified",
+   "verdict": "WEB",
+   "reasons": [
+    "web source: link not opened (run with --check-urls to test it)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R61",
+   "label": "verified",
+   "verdict": "NOT_FOUND",
+   "reasons": [
+    "not found in Crossref, DataCite, OpenAlex, arXiv or Open Library; check by hand (books, theses, reports and non-English sources are often not indexed)"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R62",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in Crossref: https://doi.org/10.18653/v1/w19-8609"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R63",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in OpenAlex: https://doi.org/10.48550/arxiv.1707.06347"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R64",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.2501.12948"
+   ]
+  },
+  {
+   "doc": "P3",
+   "n": "R65",
+   "label": "verified",
+   "verdict": "VERIFIED",
+   "reasons": [
+    "found in DataCite: https://doi.org/10.48550/arxiv.1711.05101"
+   ]
+  }
+ ]
+}
