@@ -26,7 +26,7 @@ plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 11, "text.color"
 fig, axes = plt.subplots(1, 2, figsize=(11, 4.2), sharey=True)
 fig.patch.set_facecolor("white")
 panels = [(axes[0], caught, n_bad, f"Problem references caught (of {n_bad})", "higher is better"),
-          (axes[1], alarms, n_ok, f"Correct references flagged (of {n_ok})", "lower is better")]
+          (axes[1], alarms, n_ok, f"Correct references wrongly flagged (of {n_ok})", "false alarms: lower is better")]
 for ax, values, total, title, hint in panels:
     ax.barh(tools, values, color=colors, height=0.62)
     ax.set_xlim(0, total)
@@ -69,7 +69,7 @@ ax.annotate("better", xy=(12, 90), xytext=(24, 74), fontsize=10, color=MUTED, ha
             arrowprops={"arrowstyle": "->", "color": MUTED, "shrinkA": 4, "shrinkB": 10})
 ax.set_xlim(0, 80)
 ax.set_ylim(45, 102)
-ax.set_xlabel("Correct references flagged (%), lower is better")
+ax.set_xlabel("Correct references wrongly flagged (%), lower is better")
 ax.set_ylabel("Problem references caught (%), higher is better")
 ax.set_title("Catching problems without crying wolf\n", loc="left", fontsize=13, fontweight="bold")
 ax.grid(color=GRID, linewidth=0.8)

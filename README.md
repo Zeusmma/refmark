@@ -159,9 +159,9 @@ On more than 240 versions of real reports and literature reviews this produced n
 
 In 2026, Badalova and Mayr checked 104 references from three published papers by hand: 71 correct, 33 problematic (invented, or with a wrong title, author, venue, year or DOI). They ran five checkers on them and published every result ([paper](https://arxiv.org/abs/2607.22693), [data](https://doi.org/10.5281/zenodo.21457492), CC BY 4.0). `bench/run_external.py` downloads their data and runs refmark on the same references.
 
-![Problem references caught and correct references flagged, six tools](docs/external-benchmark.svg)
+![Problem references caught (higher is better) and correct references wrongly flagged (lower is better), six tools](docs/external-benchmark.svg)
 
-| Tool | Problem references caught (of 33) | Correct references flagged (of 71) | Flags that are real problems |
+| Tool | Problem references caught (of 33), higher is better | Correct references wrongly flagged (of 71), lower is better | Flags that are real problems |
 |---|---|---|---|
 | CheckIfExist | 31 | 34 | 48 % |
 | HalluCiteChecker | 18 | 20 | 47 % |
@@ -267,25 +267,25 @@ If you give a contact e-mail (`refmark setup`, or `REFMARK_MAILTO=you@example.or
 
 ## Compared with other tools
 
-Several good open-source checkers already exist. The table compares what their READMEs say (November 2026); "?" means the README does not say.
+Several good open-source checkers already exist. The table compares what their READMEs say (checked 30 November 2026); "not stated" means the README does not mention it, not that the tool cannot do it.
 
 | | refmark | [RefChecker](https://github.com/markrussinovich/refchecker) | [Hallucinator](https://github.com/gianlucasb/hallucinator) | [HalRef](https://github.com/davidjurgens/hallucinated-reference-finder) | [CiteProof](https://github.com/aryan105825/CiteProof) |
 |---|---|---|---|---|---|
-| Reads Word `.docx` | **yes** | no (exports DOCX) | ? | no | no |
-| Reads PDF / LaTeX / BibTeX | **yes / yes / yes** | yes / yes / yes | PDF | PDF, BibTeX | PDF, text |
-| Results as comments inside the document | **yes** | no | ? | no (BibTeX comments) | no |
-| Citations in the text with no entry, entries never cited | **yes** | numbering and order only | ? | ? | no |
-| Flags the sentence that cites a retracted or missing source | **yes** | shows the citing sentence in its web UI | ? | ? | no |
-| Retracted papers | yes | yes | yes | ? | ? |
-| Expressions of concern, corrections | **yes** | ? | ? | ? | ? |
-| Duplicate entries | yes | when adding entries | ? | across a batch of PDFs | ? |
-| Invented co-authors, wrong first name, wrong journal | yes | ? | ? | ? | ? |
+| Reads Word `.docx` | **yes** | no (exports DOCX) | no | no | no |
+| Reads PDF / LaTeX / BibTeX | **yes / yes / yes** | yes / yes / yes | PDF (also ZIP or tar.gz of PDFs) | PDF (tuned for ACL papers) | PDF, pasted text |
+| Results as comments inside the document | **yes** | no | no | no (BibTeX comments) | no |
+| Citations in the text with no entry, entries never cited | **yes** | numbering and order only | not stated | not stated | no |
+| Flags the sentence that cites a retracted or missing source | **yes** | shows the citing sentence in its web UI | not stated | not stated | no |
+| Retracted papers | yes | yes | yes | not stated | not stated |
+| Expressions of concern, corrections | **yes** | not stated | not stated | not stated | not stated |
+| Duplicate entries | yes | when adding entries | not stated | across a batch of PDFs | not stated |
+| Wrong authors / wrong journal | yes / yes | yes / yes | yes / not stated | yes, also author order / not stated | first author / yes |
 | Corrections as Word tracked changes | **yes** | no | no | no | no |
-| Shareable report / BibTeX export | **HTML, BibTeX, JSON** | HTML, Markdown, PDF, DOCX, RIS | ? | annotated BibTeX | ? |
+| Shareable report / BibTeX export | **HTML, BibTeX, JSON** | HTML, Markdown, PDF, DOCX, RIS | JSON, CSV, Markdown, HTML | annotated BibTeX, JSON | JSON, corrected reference |
 | Needs an LLM | **no** | for deep checks | no | optional | no |
 | Indexes | Crossref, DataCite, OpenAlex, arXiv, Open Library | Semantic Scholar, OpenAlex, Crossref, DBLP, ACL, USENIX | 12+ incl. PubMed, DBLP, Semantic Scholar | Semantic Scholar, Crossref, DBLP, OpenAlex | Crossref, OpenAlex |
-| Correct references flagged on the independent benchmark | **2 of 71** | 36 of 71 | 28 of 71 | 53 of 71 | not tested |
-| License | MIT | MIT | AGPL-3.0 | MIT | ? |
+| Correct references wrongly flagged on the independent benchmark (false alarms, lower is better) | **2 of 71** | 36 of 71 | 28 of 71 | 53 of 71 | not tested |
+| License | MIT | MIT | AGPL-3.0 | MIT | not stated |
 
 Where refmark is ahead:
 
