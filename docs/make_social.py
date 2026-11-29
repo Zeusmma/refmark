@@ -18,8 +18,8 @@ ax.set_xlim(0, 1280)
 ax.set_ylim(0, 640)
 ax.axis("off")
 ax.text(80, 470, "refmark", fontsize=64, fontweight="bold", color="#f0f6fc", family="DejaVu Sans")
-ax.text(80, 400, "Check the references of a Word document.", fontsize=26, color="#c9d1d9", family="DejaVu Sans")
-ax.text(80, 355, "Findings come back as comments in the document.", fontsize=26, color="#c9d1d9",
+ax.text(80, 400, "Check the references of a paper: Word, PDF, LaTeX, BibTeX.", fontsize=26, color="#c9d1d9", family="DejaVu Sans")
+ax.text(80, 355, "Findings come back as Word comments and reports.", fontsize=26, color="#c9d1d9",
         family="DejaVu Sans")
 rows = [("#f85149", "Retracted paper"), ("#db61a2", "Not found in any index"), ("#d29922", "Details do not match"),
         ("#d29922", "Cited in the text, missing from the list"), ("#3fb950", "Verified")]
