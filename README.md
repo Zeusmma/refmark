@@ -215,7 +215,7 @@ The last full run started from an empty cache. During it, OpenAlex's free daily 
 
 A run with an empty cache once turned up a weakness: arXiv rate-limits bursts, and a refusal used to make the whole reference "could not check". Now refmark retries arXiv once, then skips it for the rest of the run with a note, as it already did for OpenAlex. The same applies to Open Library.
 
-Sixteen rounds of independent review by other AI models (Gemini, DeepSeek and thirteen parallel Claude Sonnet testers who built hostile documents and ran them) went into these numbers. A fuzz test feeds hundreds of hostile strings through every parser to make sure no pattern can hang. They looked for inputs that make a fake reference pass, or a citation finding false. Every real finding has a regression test in `tests/` (about 200 offline tests, run on Python 3.10 to 3.14; the CI workflow runs them on Linux, Windows and macOS).
+More than twenty rounds of independent review by other AI models (Gemini, DeepSeek and parallel Claude Sonnet testers who built hostile documents and ran them, plus a separate three-agent security audit) went into these numbers. A fuzz test feeds hundreds of hostile strings through every parser to make sure no pattern can hang. They looked for inputs that make a fake reference pass, or a citation finding false. Every real finding has a regression test in `tests/` (about 200 offline tests, run on Python 3.10 to 3.14; the CI workflow runs them on Linux, Windows and macOS).
 
 Reproduce:
 
